@@ -1,0 +1,53 @@
+{
+  "os": "Darwin 27.0.0 (macOS-27.0-arm64-arm-64bit-Mach-O)",
+  "machine_model": "Mac15,3",
+  "cpu": "Apple M3",
+  "cpu_cores_physical": 8,
+  "cpu_cores_logical": 8,
+  "ram_gb": 16.0,
+  "python": "3.13.1",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "numpy": "2.5.5",
+  "scikit_learn": "1.10.0",
+  "psutil": "7.2.2",
+  "device": "mps",
+  "energy_method": "powermetrics",
+  "idle_power_w": 2.874,
+  "note_memory": "Apple Silicon uses unified memory (CPU and GPU share the same RAM). peak_gpu_mem_* = peak tensor memory of the model (weights, gradients, optimizer state, activations; dataset tensors excluded), sampled with torch.mps.current_allocated_memory. gpu_driver_mem_* = Metal driver reservation (torch.mps.driver_allocated_memory), includes cache.",
+  "codecarbon": "3.3.3",
+  "config": {
+    "models": [
+      "MLP",
+      "SmallCNN",
+      "MediumCNN",
+      "ResNet18"
+    ],
+    "fractions": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "repeats": 5,
+    "epochs": 10,
+    "batch_size": 128,
+    "eval_batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "device": "auto",
+    "energy": "auto",
+    "carbon_intensity": 0.44,
+    "idle_seconds": 10,
+    "cooldown": 5,
+    "test_subset": 0,
+    "test_fractions": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "infer_min_seconds": 3.0,
+    "out": "/Users/ibrahimcavdar/Desktop/cse303_dl_project/results",
+    "quick": false,
+    "plot_only": false
+  }
+}
